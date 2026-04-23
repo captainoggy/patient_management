@@ -16,8 +16,6 @@ htmlcov/
 *.log
 
 # --- Env (keep .env.example tracked) ---
-.env
-.env.*
 !.env.example
 
 # --- Node / frontend build ---
@@ -33,3 +31,4 @@ backend/staticfiles/
 .DS_Store
 Thumbs.db
 .idea/
+config.bat
